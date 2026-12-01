@@ -1,5 +1,5 @@
 // Hifz Bridge offline support. Saves every file on first visit so the app works with no internet.
-const CACHE = 'hifz-bridge-1.1.1';
+const CACHE = 'hifz-bridge-1.1.2';
 const FILES = [
 "./",
 "index.html",
@@ -8,6 +8,8 @@ const FILES = [
 "icons.js",
 "analytics.js",
 "logo.webp",
+"logo-anim.webp",
+"logo-text.webp",
 "fonts/baloo2-500.woff2",
 "fonts/baloo2-600.woff2",
 "fonts/baloo2-700.woff2",

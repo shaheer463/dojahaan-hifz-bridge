@@ -56,6 +56,9 @@ img.ic{width:1em;height:1em;vertical-align:-0.15em}
 .hero p{margin:4px 0 0;color:var(--muted);font-size:17px}
 .logocard{background:#FEFBF4;border-radius:28px;padding:6px 10px;box-shadow:0 4px 0 var(--line);max-width:340px;margin:0 auto 10px}
 .logocard img{display:block;width:100%;height:auto}
+.logocard{background:#FCFBF5}.lgtext{position:relative}
+.twk{position:absolute;left:25.4%;top:19.8%;width:10%;aspect-ratio:1;transform:translate(-50%,-50%) scale(.6);border-radius:50%;background:radial-gradient(circle,rgba(255,214,90,.95),rgba(255,214,90,0) 65%);opacity:0;animation:twk 2.8s ease-in-out infinite;pointer-events:none}
+@keyframes twk{0%,55%,100%{opacity:0;transform:translate(-50%,-50%) scale(.6)}75%{opacity:1;transform:translate(-50%,-50%) scale(1.25)}}
 .hero p b{color:var(--hifz-deep)}
 .brandrow{display:flex;flex-direction:column;align-items:center;gap:2px;margin-bottom:2px}
 .brandrow svg{width:112px;height:112px;filter:drop-shadow(0 4px 0 rgba(27,49,64,.12))}
@@ -236,7 +239,7 @@ const $$ = (q, r=document) => [...r.querySelectorAll(q)];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const shuffle = a => { a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
 const ic = (k, cls='ic') => `<img class="${cls}" src="${IC[k]}" alt="">`;
-const APP_VERSION = '1.1.1';
+const APP_VERSION = '1.1.2';
 const app = $('#app');
 /* DoJahaan mark: a bridge carrying you across the gap between two cliffs (two worlds), under a guiding star */
 const LOGO = `<svg viewBox="0 0 100 100" aria-hidden="true">
@@ -404,7 +407,7 @@ function home(){
   show(`
     <div class="bar" style="justify-content:flex-end"><div class="stars">${ic('star')}<span>${totalStars()}</span></div></div>
     <div class="hero">
-      <div class="logocard"><img src="logo.webp" alt="DoJahaan Bridge: learning between two worlds" width="720" height="701"></div>
+      <div class="logocard">${matchMedia('(prefers-reduced-motion: reduce)').matches?`<img src="logo.webp" alt="DoJahaan Bridge: learning between two worlds" width="720" height="701">`:`<img src="logo-anim.webp" alt="" width="560" height="315"><div class="lgtext"><img src="logo-text.webp" alt="DoJahaan Bridge: learning between two worlds" width="720" height="303"><i class="twk"></i></div>`}</div>
       <p><b>Hifz Bridge</b> · Surahs 99 to 114 · Juz ʿAmma</p></div>
     <div class="doors">
       <button class="door h" id="goH">${ic('book','big')}<h2>Memorize Surahs</h2><p>Listen, recite, and put the ayahs in order.</p>

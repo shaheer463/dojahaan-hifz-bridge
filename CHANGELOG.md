@@ -7,6 +7,11 @@ Versions follow [Semantic Versioning](https://semver.org): MAJOR.MINOR.PATCH.
 - **MINOR** (1.1.0): new features that keep everyone's saved progress, like surah stories or more words.
 - **MAJOR** (2.0.0): big changes that could reset or move saved progress, or new surah ranges.
 
+## [1.1.2] - 2026-12-01
+
+### Changed
+- Animated logo on the home screen: the boy walks across the bridge and the star in "DoJahaan" twinkles. Devices set to reduce motion still see the still logo. Both images are saved for offline use.
+
 ## [1.1.1] - 2026-10-05
 
 ### Changed
